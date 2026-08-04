@@ -1,0 +1,11 @@
+Coloca aqui estas imagenes con estos nombres exactos:
+
+FondoNormal.png
+FondoRopaLavada.png
+lavadoraestado1.png
+lavadoraestado2.png
+lavadoraestado3.png
+lavadoraestado4.png
+lavadoraestado5.png
+cestaConRopa.png
+cestaSinRopa.png
